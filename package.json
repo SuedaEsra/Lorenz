@@ -18,7 +18,7 @@
     "electron",
     "tonejs"
   ],
-  "author": "Antigravity",
+  "author": "Sueda Esra",
   "license": "MIT",
   "dependencies": {
     "electron-updater": "^6.2.1",
@@ -31,7 +31,7 @@
     "@electron/notarize": "^2.3.0"
   },
   "build": {
-    "appId": "com.antigravity.lorenz-sonification",
+    "appId": "com.suedaesra.lorenz-sonification",
     "productName": "Lorenz Sonification",
     "directories": {
       "output": "dist"
@@ -46,8 +46,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "antigravity",
-        "repo": "lorenz-sonification"
+        "owner": "SuedaEsra",
+        "repo": "Lorenz"
       }
     ],
     "win": {

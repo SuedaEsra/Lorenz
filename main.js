@@ -130,7 +130,7 @@ function createMenu() {
         {
           label: 'Report an Issue',
           click: async () => {
-            await shell.openExternal('https://github.com/antigravity/lorenz-sonification/issues');
+            await shell.openExternal('https://github.com/SuedaEsra/Lorenz/issues');
           }
         }
       ]
